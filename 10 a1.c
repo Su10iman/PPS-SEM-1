@@ -1,0 +1,23 @@
+#include<stdio.h>
+#include<string.h>
+void main()
+{
+	char str1[20];
+	int i=0;
+
+	printf("Enter first String");
+	fgets(str1,sizeof(str1),stdin);
+	//gets(str1);
+	 //i=strlen (str1);
+
+	 while(str[i]!='\0')
+}
+
+
+
+
+
+
+
+
+}
